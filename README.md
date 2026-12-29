@@ -4,11 +4,7 @@ I build and run AI infrastructure in Charleston, WV, and I'm open to senior or s
 
 I came up on dial-up and BBSes, and I've been building software for about twenty years. I've worked in network security, been deputy CTO at a mesh ISP, and been CTO and CEO at a startup, then consulted for a decade. For the last three years I've been full time on AI agents and on-chain systems. I design, ship and operate them solo, so the monitoring and the bill are mine too. My own models run on a two-GPU workstation at home.
 
-## Open source
-
-I've had [fourteen pull requests](https://github.com/jesdga95/basalt/pulls?q=is%3Apr+is%3Amerged+author%3Ajdot-dev) merged into [Basalt](https://github.com/jesdga95/basalt), an open-source engine for running AI models on NVIDIA cards, between December 19 and 27, 2026. I co-authored [two fixes](https://github.com/jesdga95/basalt/commit/e22bb8f1f5397415f106f065f3c9ef9ed68e17e1) to its Qwen4 KV cache sizing and GPU memory planning. In an [independent Windows retest](https://github.com/jesdga95/basalt/issues/2820#issuecomment-7767594840), the planner predicted the exact number of experts on the GPU for one slot (10,240), and its four-slot error fell 54.2%, from 801 experts to 367.
-
-On [Hermes Agent](https://github.com/NousResearch/hermes-agent) I [fixed a session picker regression](https://github.com/NousResearch/hermes-agent/commit/f1428d83a1dabcbdb21f901fd4cfef173564aaa0) that hid drafts that had been named or pinned before the first prompt. The [author of PR #160178](https://github.com/NousResearch/hermes-agent/pull/160178#issuecomment-7889391301) cherry-picked my patch and confirmed all 71 focused tests passed. I've also built and tested proposals for [local action receipts](https://github.com/NousResearch/hermes-agent/pull/102082), [durable authority persistence](https://github.com/NousResearch/hermes-agent/pull/102085), and [delegation routes with credential isolation](https://github.com/NousResearch/hermes-agent/pull/102086).
+I've had [fourteen pull requests](https://github.com/jesdga95/basalt/pulls?q=is%3Apr+is%3Amerged+author%3Ajdot-dev) merged into [Basalt](https://github.com/jesdga95/basalt) since December 19, 2026, around GPU memory planning, KV caches and model serving. I also [fixed a session picker regression](https://github.com/NousResearch/hermes-agent/commit/f1428d83a1dabcbdb21f901fd4cfef173564aaa0) in [Hermes Agent](https://github.com/NousResearch/hermes-agent) that hid drafts that had been named or pinned before the first prompt.
 
 ## Projects
 
