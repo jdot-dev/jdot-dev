@@ -1,30 +1,29 @@
-### Jack Field — Founder-Engineer
+# Jack Field
 
-Charleston, WV. Twenty years building software end to end — network security → mesh-ISP deputy CTO → startup CTO / CEO → a decade consulting → and for the last three years, **agentic-AI infrastructure and on-chain systems**, full time.
+I build and run AI infrastructure in Charleston, WV, and I'm open to senior or staff roles in AI infrastructure and platform engineering.
 
-I design, ship, and *operate* production systems solo: LLM routing and failover, local GPU inference, MCP tool hubs, multi-agent orchestration, RAG pipelines, and autonomous agents that run 24/7 with real monitoring and real cost discipline.
+I came up on dial-up and BBSes, and I've been building software for about twenty years. I've worked in network security, been deputy CTO at a mesh ISP, and been CTO and CEO at a startup, then consulted for a decade. For the last three years I've been full time on AI agents and on-chain systems. I design, ship and operate them solo, so the monitoring and the bill are mine too. My own models run on a two-GPU workstation at home.
 
-**Selected work**
+## Open source
 
-- **[BloodRoute](https://github.com/jdot-dev/bloodroute)** — Rust LLM router with priority, cost, health, latency and weighted routing, bounded failover, durable spend limits and checked zero-cost OpenRouter receipts. Every attempt is written to disk before the request leaves.
-- **[HK](https://github.com/jdot-dev/hk)** — Rust terminal supervisor for agent swarms: task dependency graphs, bounded concurrency, local model usage tracking and inspectable per-task receipts.
-- **[Hermes Blood Browser](https://github.com/jdot-dev/hermes-blood-browser)** — Hermes Agent browser-provider plugin that runs headless Blood Browser over loopback CDP and cleans up each session's process group.
-- **[Awesome Basalt](https://github.com/jdot-dev/awesome-basalt)** — community catalog of tools, tuning guides and coding-agent integrations for the Basalt local inference engine.
-- **[Vesper Personal AI](https://github.com/jdot-dev/vesper-personal-ai)** — memory-grounded assistant with Recall, Plan and Explain skills, backed by Nebius Token Factory and NVIDIA Nemotron.
+I've had [fourteen pull requests](https://github.com/jesdga95/basalt/pulls?q=is%3Apr+is%3Amerged+author%3Ajdot-dev) merged into [Basalt](https://github.com/jesdga95/basalt), an open-source engine for running AI models on NVIDIA cards, between December 19 and 27, 2026. I co-authored [two fixes](https://github.com/jesdga95/basalt/commit/e22bb8f1f5397415f106f065f3c9ef9ed68e17e1) to its Qwen4 KV cache sizing and GPU memory planning. In an [independent Windows retest](https://github.com/jesdga95/basalt/issues/2820#issuecomment-7767594840), the planner predicted the exact number of experts on the GPU for one slot (10,240), and its four-slot error fell 54.2%, from 801 experts to 367.
 
-**Open-source contributions**
+On [Hermes Agent](https://github.com/NousResearch/hermes-agent) I [fixed a session picker regression](https://github.com/NousResearch/hermes-agent/commit/f1428d83a1dabcbdb21f901fd4cfef173564aaa0) that hid drafts that had been named or pinned before the first prompt. The [author of PR #160178](https://github.com/NousResearch/hermes-agent/pull/160178#issuecomment-7889391301) cherry-picked my patch and confirmed all 71 focused tests passed. I've also built and tested proposals for [local action receipts](https://github.com/NousResearch/hermes-agent/pull/102082), [durable authority persistence](https://github.com/NousResearch/hermes-agent/pull/102085), and [delegation routes with credential isolation](https://github.com/NousResearch/hermes-agent/pull/102086).
 
-- **[Basalt](https://github.com/jesdga95/basalt)** — co-authored [two fixes for Qwen4 KV cache sizing and GPU memory planning](https://github.com/jesdga95/basalt/commit/e22bb8f1f5397415f106f065f3c9ef9ed68e17e1). In an [independent Windows retest](https://github.com/jesdga95/basalt/issues/2820#issuecomment-7767594840), the planner predicted the exact number of GPU-resident experts for one slot (10,240); four-slot prediction error fell **54.2%** (801 → 367 experts).
-- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** — [fixed a session picker regression](https://github.com/NousResearch/hermes-agent/commit/f1428d83a1dabcbdb21f901fd4cfef173564aaa0) that hid drafts users had named or pinned before their first prompt. The [author of PR #160178](https://github.com/NousResearch/hermes-agent/pull/160178#issuecomment-7889391301) cherry-picked the patch and confirmed all 71 focused tests passed. Also implemented and tested proposals for [local action receipts](https://github.com/NousResearch/hermes-agent/pull/102082), [durable authority persistence](https://github.com/NousResearch/hermes-agent/pull/102085), and [delegation routes with credential isolation](https://github.com/NousResearch/hermes-agent/pull/102086).
+## Projects
 
-**Earlier work**
+- [BloodRoute](https://github.com/jdot-dev/bloodroute) is my LLM router. It picks a route by priority, cost, health, latency or weight, with bounded failover and durable spend limits, and it checks the receipts on zero-cost OpenRouter calls. Every attempt gets written to disk before the request leaves.
+- [HK](https://github.com/jdot-dev/hk) supervises agent swarms from the terminal. It handles which tasks depend on which, caps how many run at once, tracks local model usage, and leaves a receipt for each task that you can inspect.
+- [Hermes Blood Browser](https://github.com/jdot-dev/hermes-blood-browser) is a Hermes Agent plugin that runs headless Blood Browser over loopback CDP and cleans up each session's process group.
+- [Vesper Personal AI](https://github.com/jdot-dev/vesper-personal-ai) is a memory-grounded assistant with Recall, Plan and Explain skills, backed by Nebius Token Factory and NVIDIA Nemotron.
+- [Awesome Basalt](https://github.com/jdot-dev/awesome-basalt) is a community catalog of tools, tuning guides and coding-agent integrations.
+- [nopipe](https://github.com/jdot-dev/nopipe) is earlier work, about 10k lines of non-custodial swap infrastructure for AI agents on Base. [hoot-contracts](https://github.com/jdot-dev/hoot-contracts) and [human-oracle](https://github.com/jdot-dev/human-oracle) are earlier too.
+- APBench, also earlier, is FAA and aviation forecasting SaaS with SSO and provenance on every metric.
 
-- **[nopipe](https://github.com/jdot-dev/nopipe)** — ~10k-LOC Rust non-custodial swap infrastructure for AI agents on Base; also [hoot-contracts](https://github.com/jdot-dev/hoot-contracts) and [human-oracle](https://github.com/jdot-dev/human-oracle).
-- **APBench** — FAA / aviation forecasting SaaS with per-metric provenance and SSO.
-- **Vesper** — dual-hub AI agent control plane (TypeScript, MCP tool hub, model routing, Qdrant vector cache).
+## Stack
 
-**Stack** — Rust · TypeScript · Go · Python · Solidity / EVM · React / Next.js · Docker · local LLM inference · MCP & multi-agent orchestration
+You'll see a lot of Rust here, as BloodRoute, HK and nopipe are all written in it. I also use TypeScript, Go, Python and Solidity, plus React, Next.js, Docker, RAG pipelines and MCP.
 
-Open to senior/staff AI-infrastructure and platform engineering roles.
+## Contact
 
-🌐 [jdot.dev](https://jdot.dev) &nbsp;·&nbsp; [fieldkraft.com](https://fieldkraft.com) &nbsp;·&nbsp; 📍 Charleston, WV &nbsp;·&nbsp; ✉️ jdotfield@gmail.com
+If you're hiring for any of that, email me at [jdotfield@gmail.com](mailto:jdotfield@gmail.com). There's more at [jdot.dev](https://jdot.dev) and [fieldkraft.com](https://fieldkraft.com).
